@@ -40,6 +40,7 @@ const randomSuit = generateRandomArr(suit);
   cardNumber.style.color =
     randomSuit === "♥" || randomSuit === "♦" ? "red" : "black";
 }
+generateCard();
 btn.addEventListener("click", generateCard);
 setInterval(generateCard, 10000);
 
